@@ -1,0 +1,38 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/layer_chassis"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/widget_vinyl_chassis"
+        android:scaleType="fitXY" />
+
+    <ImageView
+        android:id="@+id/layer_vinyl"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:layout_gravity="start|top"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/widget_vinyl_disc" />
+
+    <ImageView
+        android:id="@+id/layer_cover"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="start|top"
+        android:layout_marginStart="57dp"
+        android:layout_marginTop="49dp"
+        android:src="@drawable/widget_album_mask" />
+
+    <ImageView
+        android:id="@+id/layer_tonearm"
+        android:layout_width="74dp"
+        android:layout_height="120dp"
+        android:layout_gravity="end|top"
+        android:layout_marginEnd="22dp"
+        android:layout_marginTop="4dp"
+        android:src="@drawable/widget_tonearm" />
+</FrameLayout>

@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Y2KVinylWidget" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
